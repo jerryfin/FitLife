@@ -1,4 +1,16 @@
 # Проект FitLife - MVP версия 1.0
+import pyfiglet
+print(pyfiglet.figlet_format("Fit Life", font="big"))
+
+from InquirerPy import inquirer
+
+lang = inquirer.select(
+    message="Выбери язык:",
+    choices=["Python", "Rust", "Go"],
+).execute()
+
+print(lang)
+# Python
 
 
 # 1. Знакомство
@@ -57,3 +69,4 @@ print(f'Возраст: {user_age}')
 print(f'ИМТ: {bmi}')
 print(f"Рекомендуемая норма воды: {water_needed:.1f} л. в день")
 print("Расчет окончен. Будьте здоровы!")
+
